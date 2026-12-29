@@ -4,8 +4,7 @@
   "version": "1.1.0",
   "description": "Create a website from a description, preview it, change it in plain words and publish it.",
   "author": {
-    "name": "GetSite",
-    "url": "https://getsite.ai"
+    "name": "GetSite"
   },
   "homepage": "https://getsite.ai",
   "repository": "https://github.com/morion4000/getsite-mcp",
