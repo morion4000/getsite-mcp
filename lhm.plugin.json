@@ -7,6 +7,7 @@
   "authorUrl": "https://getsite.ai",
   "category": "productivity",
   "homepage": "https://getsite.ai",
+  "icon": "https://raw.githubusercontent.com/morion4000/getsite-mcp/main/assets/logo.png",
   "cloudEndpoint": "https://mcp.getsite.ai/app",
   "tags": [
     "website",

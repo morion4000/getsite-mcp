@@ -126,6 +126,7 @@ Only this page and the small files that apps and directories read to find the se
 | `.cursor-plugin/plugin.json` | Cursor |
 | `.grok-plugin/plugin.json`, `.mcp.json` | Grok Build |
 | `lhm.plugin.json` | LobeHub |
+| `assets/logo.png`, `assets/logo-400.png` | Directories that show a logo |
 
 ## License
 

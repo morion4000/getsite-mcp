@@ -9,6 +9,7 @@
   "homepage": "https://getsite.ai",
   "repository": "https://github.com/morion4000/getsite-mcp",
   "license": "MIT",
+  "logo": "assets/logo.png",
   "keywords": [
     "getsite",
     "getsite mcp",
