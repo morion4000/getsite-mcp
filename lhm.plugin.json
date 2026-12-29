@@ -1,0 +1,18 @@
+{
+  "identifier": "getsite",
+  "name": "GetSite",
+  "version": "1.1.0",
+  "description": "Create a website from a description, preview it, change it in plain words and publish it.",
+  "author": "GetSite",
+  "authorUrl": "https://getsite.ai",
+  "category": "productivity",
+  "homepage": "https://getsite.ai",
+  "cloudEndpoint": "https://mcp.getsite.ai/app",
+  "tags": [
+    "website",
+    "website builder",
+    "landing page",
+    "small business",
+    "web design"
+  ]
+}
