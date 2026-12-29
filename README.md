@@ -62,11 +62,19 @@ grok mcp add --transport http getsite https://mcp.getsite.ai/app
 
 ### Cline
 
-Add this to Cline's MCP settings file, then authorize the server in the browser:
+In the terminal, this one command is the whole setup:
+
+```bash
+cline mcp add getsite https://mcp.getsite.ai/app --transport http --yes
+```
+
+Only if you use the editor extension and not the terminal: open Cline's MCP settings from the extension and add this instead of running the command:
 
 ```json
 { "mcpServers": { "getsite": { "type": "streamableHttp", "url": "https://mcp.getsite.ai/app" } } }
 ```
+
+The first time you use it, authorize the server in the browser.
 
 ### Kiro
 
